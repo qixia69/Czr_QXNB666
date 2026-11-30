@@ -1,17 +1,14 @@
 {
-  "version": "17.0",
-  "versionCode": 16,
-  "downloadUrl": "https://github.com/qixia69/Czr_QXNB666/releases/download/NexTool/NexTool_6.0.apk",
-  "backupUrl": "https://share.feijipan.com/s/8I9Wq8Fm",
+  "version": "2.0",
+  "downloadUrl": "https://ghproxy.net/https://github.com/qixia69/Czr_QXNB666/releases/download/Ptr%E8%B5%84%E6%BA%90/Ptr._2.0.apk",
+  "backupUrl": "https://share.feijipan.com/s/uQfwyBpp",
   "changelog": [
-    "v17.0已发布，更新内容如下。",
-    "Al 调参新增输出倍速可调，x1.0 至x10.0 共 19 档。",
-    "输出倍速作用于思考过程与参数代码的文字逐字输出。",
-    "预计输出时间（ETA）会跟随倍速实时变化。",
-    "倍速设置自动记忆，下次打开沿用上次的选择。",
-    "输出中途可随时调整倍速，无需重新开始分析。",
-    "修复 Android 16 WebView 桥接 Method not found 问题。",
-    "已续费123账号，账号名与密码还是123。"
-  ],
-  "forceUpdate": false
+    "1. 修复双击开屏视频直接进入主界面的问题",
+    "2. 面板特效新增「下雨」效果",
+    "3. 准心新增自动顺时针/逆时针旋转与旋转速度调节",
+    "4. 优化面板按键点击与选中效果",
+    "5. 新增检测更新与强制更新功能",
+    "6. 支持最多同时显示四个准心，二/三/四准心独立子面板",
+    "7. 图片样式扩展至 29 个"
+  ]
 }
