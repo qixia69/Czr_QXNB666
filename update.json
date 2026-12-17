@@ -1,14 +1,14 @@
 {
-  "version": "6.0",
-  "downloadUrl": "https://github.com/qixia69/Czr_QXNB666/releases/download/Ptr%E8%B5%84%E6%BA%90/DeepSeek_._6.0.apk",
+  "version": "1",
+  "downloadUrl": "https://github.com/qixia69/Czr_QXNB666/releases/download/Ptr%E8%B5%84%E6%BA%90/XNTV.Pro.Max_A1.apk",
   "backupUrl": "https://share.feijipan.com/s/uQfwyBpp",
   "changelog": [
-    "1. 修复部分输入问题",
-    "2. 新增几个准心",
+    "1. 修复部分已知问题",
+    "2. 新增一个准心",
     "3. 优化页面UI",
-    "4. 新增豆沙AI",
-    "5. 修复部分情况下闪退问题",
-    "6. 优化调色板效果",
-    "7. 新增账号管理"
+    "4. 优化AI逻辑",
+    "5. 新增部分功能",
+    "6. 优化部分逻辑",
+    "7. 优化卡顿问题"
   ]
 }
