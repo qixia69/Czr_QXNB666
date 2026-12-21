@@ -1,14 +1,14 @@
 {
-  "version": "A2",
-  "downloadUrl": "https://github.com/qixia69/Czr_QXNB666/releases/download/Ptr%E8%B5%84%E6%BA%90/XNTV.Pro.Max_A2.apk",
+  "version": "A3",
+  "downloadUrl": "https://github.com/qixia69/Czr_QXNB666/releases/download/Ptr%E8%B5%84%E6%BA%90/LOVE.Pro.Max_A3.apk",
   "backupUrl": "https://share.feijipan.com/s/uQfwyBpp",
   "changelog": [
     "1. 修复部分已知问题",
-    "2. 新增一个准心",
-    "3. 优化页面UI",
-    "4. 优化AI逻辑",
-    "5. 新增部分功能",
-    "6. 优化部分逻辑",
-    "7. 优化卡顿问题"
+    "2. 新增倒数日功能",
+    "3. 新增面板小白条",
+    "4. 更换液体玻璃UI",
+    "5. 优化部分动画",
+    "6. 调整部分布局",
+    "7. 新增50+个动态背景"
   ]
 }
