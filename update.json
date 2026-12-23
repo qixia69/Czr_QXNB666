@@ -1,14 +1,14 @@
 {
-  "version": "A3",
+  "version": "A4",
   "downloadUrl": "https://github.com/qixia69/Czr_QXNB666/releases/download/Ptr%E8%B5%84%E6%BA%90/LOVE.Pro.Max_A3.apk",
   "backupUrl": "https://share.feijipan.com/s/uQfwyBpp",
   "changelog": [
-    "1. 修复部分已知问题",
-    "2. 新增倒数日功能",
-    "3. 新增面板小白条",
-    "4. 更换液体玻璃UI",
-    "5. 优化部分动画",
-    "6. 调整部分布局",
-    "7. 新增50+个动态背景"
+    "1. 主页倒计时适配横屏",
+    "2. 修复网易云音乐播放音乐时关闭面板导致音乐暂停bug",
+    "3. 歌词灵动岛样式优化",
+    "4. 整体更换液体玻璃UI",
+    "5. 修复进度条卡97%的问题",
+    "6. 新增配置分享码功能",
+    "7. 新增准心彩色渐变模式"
   ]
 }
